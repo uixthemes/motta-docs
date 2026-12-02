@@ -132,6 +132,7 @@ export default defineConfig({
           label: 'Product Page',
           items: [
             'product-page/product-layouts',
+            'product-page/product-types',
             'product-page/product-settings',
             'product-page/sticky-atc',
             'product-page/size-guide',
@@ -143,8 +144,6 @@ export default defineConfig({
         {
           label: 'Product Types',
           items: [
-            'product-page/simple-product',
-            'product-page/variable-product',
             'product-page/color-product',
             'product-page/image-product',
             'product-page/variation-images',
@@ -152,7 +151,6 @@ export default defineConfig({
             'product-page/affiliate-product',
             'product-page/video-product',
             'product-page/product-360',
-            'product-page/grouped-product',
           ],
         },
         {
@@ -172,15 +170,10 @@ export default defineConfig({
         {
           label: 'Translation',
           items: [
+            { label: 'Overview', slug: 'translation/translate-site' },
             'translation/setup-language',
             'translation/store-translations',
             'translation/multilingual',
-          ],
-        },
-        {
-          label: 'Translate Your Site',
-          items: [
-            { label: 'Overview', slug: 'translation/translate-site' },
             'translation/loco-translate',
             'translation/poedit',
           ],
