@@ -1,0 +1,43 @@
+{
+  "name": "motta-docs",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:md": "markdownlint-cli2",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{md,mdx}": [
+      "prettier --write",
+      "markdownlint-cli2 --fix"
+    ],
+    "*.{js,mjs,ts,cjs,json,yml,yaml}": [
+      "prettier --write"
+    ]
+  },
+  "dependencies": {
+    "@astrojs/starlight": "0.43.2",
+    "astro": "7.4.14",
+    "sharp": "^0.34.5",
+    "starlight-image-zoom": "0.16.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.4",
+    "markdownlint-cli2": "^0.22.1",
+    "prettier": "^3.8.3",
+    "prettier-plugin-astro": "^0.14.1",
+    "typescript": "^6.0.3"
+  }
+}
