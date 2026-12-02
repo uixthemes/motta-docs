@@ -173,9 +173,9 @@ export default defineConfig({
             { label: 'Overview', slug: 'translation/translate-site' },
             'translation/setup-language',
             'translation/store-translations',
-            'translation/multilingual',
             'translation/loco-translate',
             'translation/poedit',
+            'translation/multilingual',
           ],
         },
         {
