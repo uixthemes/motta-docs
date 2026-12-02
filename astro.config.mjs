@@ -27,6 +27,8 @@ export default defineConfig({
     '/shop/filter-by-attributes/': '/motta/shop/products-filter/#filter-by-attributes',
     '/shop/filter-by-color/': '/motta/shop/products-filter/#filter-by-color',
     '/shop/filter-by-size/': '/motta/shop/products-filter/#filter-by-size',
+    // The Affiliate page is now a section of Product types.
+    '/product-page/affiliate-product/': '/motta/product-page/product-types/#external-product',
   },
   integrations: [
     starlight({
@@ -139,16 +141,10 @@ export default defineConfig({
             'product-page/product-tabs',
             'product-page/buy-now',
             'product-page/frequently-bought-together',
-          ],
-        },
-        {
-          label: 'Product Types',
-          items: [
             'product-page/color-product',
             'product-page/image-product',
             'product-page/variation-images',
             'product-page/countdown-product',
-            'product-page/affiliate-product',
             'product-page/video-product',
             'product-page/product-360',
           ],
