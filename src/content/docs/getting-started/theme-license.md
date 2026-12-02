@@ -1,5 +1,5 @@
 ---
-title: 'Theme License'
+title: 'Theme license'
 description: 'When purchasing Motta from ThemeForest, you have two licensing options.'
 ---
 

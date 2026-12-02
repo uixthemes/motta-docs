@@ -1,5 +1,5 @@
 ---
-title: 'Elementor Knowledge Base'
+title: 'Elementor knowledge base'
 description: 'Elementor is a modern website builder that delivers high-end page designs and advanced capabilites.'
 ---
 

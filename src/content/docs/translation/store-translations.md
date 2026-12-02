@@ -1,5 +1,5 @@
 ---
-title: 'Storing Translation Files'
+title: 'Storing translation files'
 description: 'Storing translation files in the right directory is very important to make sure the translations you’ve downloaded, created or edited remain functional and…'
 ---
 

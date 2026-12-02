@@ -1,5 +1,5 @@
 ---
-title: 'Navigation Bar'
+title: 'Navigation bar'
 description: 'To enable the Navigation Bar, go to Appearance > Customize > Mobile > Navigation Bar and select either the Standard or Standard Adaptive option.'
 ---
 

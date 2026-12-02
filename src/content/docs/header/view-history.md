@@ -1,5 +1,5 @@
 ---
-title: 'View History'
+title: 'View history'
 description: 'View History settings and options in the Motta WordPress theme.'
 ---
 

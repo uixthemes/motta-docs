@@ -1,5 +1,5 @@
 ---
-title: 'Single Product'
+title: 'Single product'
 description: 'In the Single Product Section, you will see more detailed guide to control your product page.'
 ---
 

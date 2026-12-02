@@ -1,5 +1,5 @@
 ---
-title: 'Category Menu'
+title: 'Category menu'
 description: 'Menus are the default part of any WordPress site.'
 ---
 

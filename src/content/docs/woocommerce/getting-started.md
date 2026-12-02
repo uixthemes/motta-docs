@@ -1,5 +1,5 @@
 ---
-title: 'Getting Started'
+title: 'Getting started'
 description: 'Motta is compatible with WooCommerce and includes design integration as well as custom shortcodes.'
 ---
 

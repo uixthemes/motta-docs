@@ -1,5 +1,5 @@
 ---
-title: 'Elementor Templates'
+title: 'Elementor templates'
 description: 'Like other popular page builder plugin, Elementor provide the Tempalte Libary and give you the ability to create pages with the same general design, or…'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Sticky Header'
+title: 'Sticky header'
 description: 'A sticky header is a header that remains visible at the top of the viewport even when the user scrolls down the page'
 ---
 

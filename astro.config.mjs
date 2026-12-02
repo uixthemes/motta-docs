@@ -177,16 +177,20 @@ export default defineConfig({
         {
           label: 'Customize Theme',
           items: [
-            'customize-theme/child-theme',
-            'customize-theme/customize-with-plugins',
-            'customize-theme/edit-texts',
-            'customize-theme/add-custom-fonts',
+            { label: 'Child theme', slug: 'customize-theme/child-theme' },
+            { label: 'Code snippets', slug: 'customize-theme/customize-with-plugins' },
+            { label: 'Edit theme texts', slug: 'customize-theme/edit-texts' },
+            { label: 'Add custom fonts', slug: 'customize-theme/add-custom-fonts' },
           ],
         },
         { label: 'Other', items: ['other/instagram', 'other/site-speed'] },
         {
           label: 'Updates',
-          items: ['updates/update-theme', 'updates/update-plugins', 'updates/changelog'],
+          items: [
+            { label: 'Update theme', slug: 'updates/update-theme' },
+            { label: 'Update plugins', slug: 'updates/update-plugins' },
+            { label: 'Changelog', slug: 'updates/changelog' },
+          ],
         },
       ],
     }),

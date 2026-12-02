@@ -1,5 +1,5 @@
 ---
-title: 'Secondary Menu'
+title: 'Secondary menu'
 description: 'Menus are the default part of any WordPress site.'
 ---
 

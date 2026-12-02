@@ -1,5 +1,5 @@
 ---
-title: 'Help Center'
+title: 'Help center'
 description: 'A help center page is a section of a website where customers can find answers to their questions about a product or service.'
 ---
 

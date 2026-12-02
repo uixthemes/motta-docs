@@ -1,5 +1,5 @@
 ---
-title: 'Mega Menu Vertical'
+title: 'Mega menu vertical'
 description: 'We will take a product category as an example.'
 ---
 

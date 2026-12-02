@@ -1,5 +1,5 @@
 ---
-title: 'Translate Your Website'
+title: 'Translate your website'
 description: 'In order to translate your website completele, there are things you need to translate:'
 ---
 

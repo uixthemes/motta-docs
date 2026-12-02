@@ -1,5 +1,5 @@
 ---
-title: 'Image Swatches'
+title: 'Image swatches'
 description: 'To setup the product image swatches, you can follow the steps below:'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Product Tabs'
+title: 'Product tabs'
 description: 'Gives you complete control over your product page tabs.'
 ---
 

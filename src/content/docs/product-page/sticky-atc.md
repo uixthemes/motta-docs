@@ -1,5 +1,5 @@
 ---
-title: 'Sticky Add to cart'
+title: 'Sticky add to cart'
 description: 'Sticky Add to cart settings and options in the Motta WordPress theme.'
 ---
 

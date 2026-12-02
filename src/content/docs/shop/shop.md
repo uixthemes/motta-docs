@@ -1,5 +1,5 @@
 ---
-title: 'Control Shop Display'
+title: 'Control shop display'
 description: 'In order to manage the display of the product catalog pages (like shop, category, tag pages), Motta add options in Appearance > Customize > Shop.'
 ---
 

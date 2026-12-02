@@ -1,5 +1,5 @@
 ---
-title: 'Check Out Page'
+title: 'Check out page'
 description: 'These options let you change the appearance of the WooCommerce checkout, go to Customizing ▸ Woocommerce ▸ Checkout.'
 ---
 

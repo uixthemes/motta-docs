@@ -1,5 +1,5 @@
 ---
-title: 'Header Builder'
+title: 'Header builder'
 description: "If you don't like one of pre-build header layouts, or sometimes you want to build your own header layout, or just simply add/remove icons on the header."
 ---
 

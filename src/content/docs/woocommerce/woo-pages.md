@@ -1,5 +1,5 @@
 ---
-title: 'WooCommerce Pages'
+title: 'WooCommerce pages'
 description: 'Upon installation, WooCommerce creates the following new pages via the Setup Wizard:'
 ---
 

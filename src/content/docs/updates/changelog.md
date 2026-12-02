@@ -1,6 +1,6 @@
 ---
-title: 'ChangeLog'
-description: 'ChangeLog settings and options in the Motta WordPress theme.'
+title: 'Changelog'
+description: 'See what changed in each release of the Motta WordPress theme, including new features, updates, and fixes.'
 ---
 
 **Version 1.6.6 – September 18, 2026**

@@ -1,5 +1,5 @@
 ---
-title: 'Header Layouts'
+title: 'Header layouts'
 description: 'Motta offers two methods to setup your header layout.'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Catalog Mode'
+title: 'Catalog mode'
 description: 'The Catalog Mode helps you showcase your products to customers without making them available for checkout or order.'
 ---
 

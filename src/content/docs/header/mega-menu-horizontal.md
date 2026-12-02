@@ -1,5 +1,5 @@
 ---
-title: 'Mega Menu Horizontal'
+title: 'Mega menu horizontal'
 description: 'Here is an example of a Home menu with the Tabs mode.'
 ---
 

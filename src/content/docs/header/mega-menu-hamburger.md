@@ -1,5 +1,5 @@
 ---
-title: 'Mega Menu Hamburger'
+title: 'Mega menu hamburger'
 description: 'In the Hamburger Menu or Mobile Menu, there is a header background for each menu.'
 ---
 

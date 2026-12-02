@@ -1,5 +1,5 @@
 ---
-title: 'Edit Theme Texts'
+title: 'Edit theme texts'
 description: 'Sometime, you want to edit some English texts of the theme, there is a trick to achieve it.'
 ---
 

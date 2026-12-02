@@ -1,5 +1,5 @@
 ---
-title: 'Video Featured'
+title: 'Video featured'
 description: '2.'
 ---
 

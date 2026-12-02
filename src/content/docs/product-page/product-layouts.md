@@ -1,5 +1,5 @@
 ---
-title: 'Product Layouts'
+title: 'Product layouts'
 description: 'You can select product layout in Appearnce > Customize > Single Product with the option Product Layout.'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Products Filter'
+title: 'Products filter'
 description: 'Add the Motta Products Filter widget to your catalog sidebar and configure filters by price, rating, categories, brands, attributes, color, and size.'
 ---
 

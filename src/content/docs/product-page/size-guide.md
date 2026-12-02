@@ -1,5 +1,5 @@
 ---
-title: 'Size Guide'
+title: 'Size guide'
 description: 'The more information you provide, the more your customers will be happy with your service, and what’s more useful than knowing exactly how a skinny dress…'
 ---
 

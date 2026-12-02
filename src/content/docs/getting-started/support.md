@@ -1,5 +1,5 @@
 ---
-title: 'Theme Support'
+title: 'Theme support'
 description: 'All of our items come with 6 months of included support and free lifetime updates for your theme.'
 ---
 

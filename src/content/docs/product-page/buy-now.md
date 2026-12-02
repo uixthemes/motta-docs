@@ -1,5 +1,5 @@
 ---
-title: 'Buy Now'
+title: 'Buy now'
 description: 'The Buy Now button simplifies your checkout process.'
 ---
 

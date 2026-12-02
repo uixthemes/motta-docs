@@ -1,5 +1,5 @@
 ---
-title: 'Add Custom Fonts'
+title: 'Add custom fonts'
 description: 'If you want to add custom fonts to your theme, you can follow this tutorial.'
 ---
 

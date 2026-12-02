@@ -1,5 +1,5 @@
 ---
-title: 'Create Order Tracking Page'
+title: 'Create order tracking page'
 description: 'If you want to have Order Tracking page, you must create it manually.'
 ---
 

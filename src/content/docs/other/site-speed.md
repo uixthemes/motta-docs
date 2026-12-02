@@ -1,5 +1,5 @@
 ---
-title: 'Site Speed'
+title: 'Site speed'
 description: 'There are many things can slow down your website or speed it up.'
 ---
 

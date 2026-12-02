@@ -1,5 +1,5 @@
 ---
-title: 'Product Settings'
+title: 'Product settings'
 description: 'Product Settings settings and options in the Motta WordPress theme.'
 ---
 

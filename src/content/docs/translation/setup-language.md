@@ -1,5 +1,5 @@
 ---
-title: 'Setup Language'
+title: 'Setup language'
 description: 'WordPress makes it super-easy to change the language on your website.'
 ---
 

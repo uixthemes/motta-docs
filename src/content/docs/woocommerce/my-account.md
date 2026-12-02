@@ -1,5 +1,5 @@
 ---
-title: 'My Account'
+title: 'My account'
 description: 'By default, WooCommerce plugin disable register function.'
 ---
 

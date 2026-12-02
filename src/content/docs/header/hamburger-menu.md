@@ -1,5 +1,5 @@
 ---
-title: 'Hamburger Menu'
+title: 'Hamburger menu'
 description: 'This section provides options for the content that is displayed when the user clicks the hamburger menu icon.'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Display Settings'
+title: 'Display settings'
 description: 'Motta also supports customizing these things for each popup.'
 ---
 

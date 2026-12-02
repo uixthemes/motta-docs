@@ -1,5 +1,5 @@
 ---
-title: 'Variation Images Gallery'
+title: 'Variation images gallery'
 description: 'To setup the product color swatches, you can follow the steps below:'
 ---
 

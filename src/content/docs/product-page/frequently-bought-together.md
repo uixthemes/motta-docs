@@ -1,5 +1,5 @@
 ---
-title: 'Frequently Bought Together'
+title: 'Frequently bought together'
 description: 'With Frequently Bought Together, your customers can buy related products with one single click, increasing the order value and your revenue.'
 ---
 

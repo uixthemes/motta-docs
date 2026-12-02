@@ -1,5 +1,5 @@
 ---
-title: 'Color Swatches'
+title: 'Color swatches'
 description: 'To setup the product color swatches, you can follow the steps below:'
 ---
 

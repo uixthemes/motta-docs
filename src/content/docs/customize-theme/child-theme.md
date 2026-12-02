@@ -1,5 +1,5 @@
 ---
-title: 'Customize Theme With A Child Theme'
+title: 'Customize theme with a child theme'
 description: 'A WordPress child theme allows you to apply custom code changes to your site.'
 ---
 

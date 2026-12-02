@@ -1,5 +1,5 @@
 ---
-title: 'Using Loco Translate Plugin'
+title: 'Using Loco Translate plugin'
 description: 'The easiest way to translate your theme is using the Loco Translate plugin.'
 ---
 

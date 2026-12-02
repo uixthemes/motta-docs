@@ -1,5 +1,5 @@
 ---
-title: 'Custom Text'
+title: 'Custom text'
 description: 'Custom Text settings and options in the Motta WordPress theme.'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Theme Options'
+title: 'Theme options'
 description: 'Theme option / Customize area is one of the main feature in our theme.'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Update Motta Theme'
+title: 'Update Motta theme'
 description: 'There are 3 ways to update your theme: use Envato Market Plugin for automatic theme updates or manual update the theme via FTP or WordPress.'
 ---
 

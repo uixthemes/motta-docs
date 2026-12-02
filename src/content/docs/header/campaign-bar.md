@@ -1,5 +1,5 @@
 ---
-title: 'Campaign Bar'
+title: 'Campaign bar'
 description: 'You can go to Appearance > Customize > Header > Campaign Bar to control the Campaign Bar, such as turning it on/off, selecting the Campaign Bar position,…'
 ---
 

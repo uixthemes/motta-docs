@@ -1,5 +1,5 @@
 ---
-title: 'Config Mega Menu'
+title: 'Config mega menu'
 description: 'The theme adds some options to the menu item.'
 ---
 
