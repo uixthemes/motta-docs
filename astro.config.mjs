@@ -17,6 +17,16 @@ export default defineConfig({
     '/installation/config-plugins/':
       '/motta/getting-started/install-theme/#step-4-configure-image-sizes',
     '/installation/import-demo/': '/motta/getting-started/install-theme/#step-5-import-demo',
+    // The Products Filter section is now a single page under Shop.
+    '/shop/active-products-filter/': '/motta/shop/products-filter/#add-the-widget',
+    '/shop/products-filter-options/': '/motta/shop/products-filter/#filter-options',
+    '/shop/filter-by-price/': '/motta/shop/products-filter/#filter-by-price',
+    '/shop/filter-by-rating/': '/motta/shop/products-filter/#filter-by-rating',
+    '/shop/filter-by-categories/': '/motta/shop/products-filter/#filter-by-categories',
+    '/shop/filter-by-brands/': '/motta/shop/products-filter/#filter-by-brands',
+    '/shop/filter-by-attributes/': '/motta/shop/products-filter/#filter-by-attributes',
+    '/shop/filter-by-color/': '/motta/shop/products-filter/#filter-by-color',
+    '/shop/filter-by-size/': '/motta/shop/products-filter/#filter-by-size',
   },
   integrations: [
     starlight({
@@ -110,20 +120,12 @@ export default defineConfig({
         },
         {
           label: 'Shop',
-          items: ['shop/wishlist', 'shop/compare', 'shop/currency', 'shop/shop'],
-        },
-        {
-          label: 'Products Filter',
           items: [
-            'shop/active-products-filter',
-            'shop/products-filter-options',
-            'shop/filter-by-price',
-            'shop/filter-by-rating',
-            'shop/filter-by-categories',
-            'shop/filter-by-brands',
-            'shop/filter-by-attributes',
-            'shop/filter-by-color',
-            'shop/filter-by-size',
+            'shop/wishlist',
+            'shop/compare',
+            'shop/currency',
+            'shop/products-filter',
+            'shop/shop',
           ],
         },
         {
