@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-User documentation for the Motta WordPress theme, built with **Astro 6 + Starlight 0.39**. Hosted at `https://docs.uix.store/motta/`. Pure documentation site — no API routes, no server code, no database.
+User documentation for the Motta WordPress theme, built with **Astro 7 + Starlight 0.43**. Hosted at `https://docs.uix.store/motta/`. Pure documentation site — no API routes, no server code, no database.
 
 The site was migrated from Docsify. The original Docsify sources (`_sidebar.md`, section folders at the repo root, `_images/`) are in git history before the migration commit.
 
