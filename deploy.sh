@@ -25,6 +25,11 @@ SSH_PORT="${SSH_PORT:-22}"
 # Trailing slash matters — keep it.
 DEPLOY_PATH="${DEPLOY_PATH:-/home/docs.uix.store/public_html/motta/}"
 
+# Optional owner:group to set on the deployed files (e.g. www-data:www-data).
+# Applied over SSH after the transfer, because macOS's bundled rsync has no
+# --chown. Leave empty to keep the uploading user's ownership.
+DEPLOY_OWNER="${DEPLOY_OWNER:-}"
+
 # Local build output. The CONTENTS of this dir map to the /motta/ URL,
 # because astro.config.mjs sets base: '/motta'. The trailing slash means
 # "copy the contents of dist/", not the dist/ folder itself.
@@ -34,11 +39,12 @@ DIST_DIR="dist/"
 cd "$(dirname "$0")"
 
 DO_BUILD=1
+DRY_RUN=0
 RSYNC_EXTRA=()
 for arg in "$@"; do
   case "$arg" in
     --no-build) DO_BUILD=0 ;;
-    --dry-run)  RSYNC_EXTRA+=(--dry-run --itemize-changes) ;;
+    --dry-run)  RSYNC_EXTRA+=(--dry-run --itemize-changes); DRY_RUN=1 ;;
     *) echo "Unknown option: $arg" >&2; exit 2 ;;
   esac
 done
@@ -67,5 +73,10 @@ rsync -avz --delete \
   -e "ssh -p $SSH_PORT" \
   "$DIST_DIR" \
   "$SSH_TARGET:$DEPLOY_PATH"
+
+if [[ -n "$DEPLOY_OWNER" && "$DRY_RUN" -eq 0 ]]; then
+  echo "==> Setting ownership to $DEPLOY_OWNER"
+  ssh -p "$SSH_PORT" "$SSH_TARGET" "chown -R '$DEPLOY_OWNER' '$DEPLOY_PATH'"
+fi
 
 echo "==> Done. Verify: curl -I https://docs.uix.store/motta/"
