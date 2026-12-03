@@ -3,35 +3,35 @@ title: 'Changelog'
 description: 'See what changed in each release of the Motta WordPress theme, including new features, updates, and fixes.'
 ---
 
-**Version 1.6.6 – September 18, 2026**
+## Version 1.6.6 – September 18, 2026
 
 - Updated: WooCommerce template files.
 
-**Version 1.6.5 – August 10, 2026**
+## Version 1.6.5 – August 10, 2026
 
 - Updated: WooCommerce template files.
 - Fixed: add nofollow attribute to wishlist and comparison buttons.
 
-**Version 1.6.4 – June 1, 2026**
+## Version 1.6.4 – June 1, 2026
 
 - Updated: WooCommerce template files.
 - Fixed: Security vulnerabilities.
 
-**Version 1.6.3 – February 22, 2026**
+## Version 1.6.3 – February 22, 2026
 
 - Updated: WooCommerce 10.5.2 template files.
 
-**Version 1.6.2 – February 09, 2026**
+## Version 1.6.2 – February 09, 2026
 
 - Updated: WooCommerce 10.5 template files.
 - Enhanced: Moved theme builder menus to Appearance menu for improved accessibility and management.
 - Fixed: Minor styling inconsistencies and performance optimizations.
 
-**Version 1.6.1 – January 21, 2026**
+## Version 1.6.1 – January 21, 2026
 
 - Fixed: Security vulnerabilities.
 
-**Version 1.6.0 – January 19, 2026**
+## Version 1.6.0 – January 19, 2026
 
 - Enhanced: Category hamburger menu with icon dimensions for better visual consistency.
 - Enhanced: Translation support for footer mobile layout in WPML.
@@ -50,7 +50,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: The filter widgets that do not display categories.
 - Fixed: Improve layout shifted issues with the recently viewed carousel widget.
 
-**Version 1.5.4 – September 30, 2025**
+## Version 1.5.4 – September 30, 2025
 
 - Updated: The templates of WooCommerce 10.2
 - Enhanced: Page header's content now supports shortcodes.
@@ -63,12 +63,12 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Layout shift issues with product card layouts v1 and v2.
 - Fixed: Overlapping text in the product description on mobile.
 
-**Version 1.5.3 – August 15, 2025**
+## Version 1.5.3 – August 15, 2025
 
 - Updated: The templates of WooCommerce 10.1
 - Enhanced: Auto-focus on the search field on mobile
 
-**Version 1.5.2 – July 22, 2025**
+## Version 1.5.2 – July 22, 2025
 
 - Updated: The templates of WooCommerce 10.0
 - Enhanced: Improved AJAX search performance
@@ -76,41 +76,41 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: JS error on single-product.js with `motta_countdown()` function
 - Fixed: Clicking on hamburger menu title still redirect to page even with setting is selected to not
 
-**Version 1.5.1 – June 10, 2025**
+## Version 1.5.1 – June 10, 2025
 
 - Updated: The templates of WooCommerce 9.9
 
-**Version 1.5.0 – June 4, 2025**
+## Version 1.5.0 – June 4, 2025
 
 - Fixed: CSS inconsistencies in the product gallery layout
 - Fixed: Store page header layout issues on the store page when using Dokan
 - Fixed: Incorrect display of top categories on the shop page
 - Fixed: Errors occurring when the Motta Addons plugin is not installed
 
-**Version 1.4.9 – April 15, 2025**
+## Version 1.4.9 – April 15, 2025
 
 - Updated: The templates of WooCommerce 9.8.1
 - Fixed: AJAX search shows out-of-stock products
 - Fixed: Related Posts section is not displayed
 
-**Version 1.4.8 – March 14, 2025**
+## Version 1.4.8 – March 14, 2025
 
 - Enhanced: Support Rankmath SEO breadcrumbs
 - Fixed: Elementor library does not work
 
-**Version 1.4.7 – March 5, 2025**
+## Version 1.4.7 – March 5, 2025
 
 - Enhanced: Compatibility with WooCommerce 9.7.1 templates
 - Fixed: CSS issues affecting the checkout form
 
-**Version 1.4.6 – January 23 2025**
+## Version 1.4.6 – January 23 2025
 
 - Updated: The templates of WooCommerce 9.6.0
 - New: Add a new option to hide the product brand on the product page ([Screenshot](https://prnt.sc/D9VHkYqD_qsU))
 - Updated: Disable Ecomus Product Brand when WooCommerce Product Brand is enabled
 - Updated: Add a new option to sync the brand thumbnails ([Screenshot](https://prnt.sc/D2Mh4rYv_UTx))
 
-**Version 1.4.5 – January 15 2025**
+## Version 1.4.5 – January 15 2025
 
 - New: Add background overlay option in Motta Slider element
 - New: Add a new option to show out of stock products at the end of the catalog(<https://prnt.sc/YdehtQdLm5c3>)
@@ -118,32 +118,32 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Can't move product item in the related products on mobile
 - Fixed: Display the account name as the display name instead of the nickname
 
-**Version 1.4.4 – December 30 2024**
+## Version 1.4.4 – December 30 2024
 
 - Fixed: A broken out-of-stock style in the product card
 
-**Version 1.4.3 – December 28 2024**
+## Version 1.4.3 – December 28 2024
 
 - Update: Compatible with Elementor 3.26.3
 
-**Version 1.4.2 – December 20 2024**
+## Version 1.4.2 – December 20 2024
 
 - New: Add a new option to change the product category description at the bottom of the catalog page
 - Updated: The templates of WooCommerce 9.5.1
 - Fixed: The slider doesn't work with autoplay delay option
 
-**Version 1.4.1 – December 02 2024**
+## Version 1.4.1 – December 02 2024
 
 - Fixed: Product catalog page load animation removed on mobile
 
-**Version 1.4.0 – November 20 2024**
+## Version 1.4.0 – November 20 2024
 
 - Updated: The templates of WooCommerce 9.4.1
 - Updated: The templates of Wishlist
 - Fixed: Responsive columns of the Brands Grid widget
 - Fixed: Some bugs related CSS
 
-**Version 1.3.9 – October 29 2024**
+## Version 1.3.9 – October 29 2024
 
 - New: Add a new option to control table columns on the compare page(Appearance > Customizer > Woocomerce > Compare Page)
 - New: Added new option to change the product title heading tag(Appearance > Customizer > Shop > Product Card > Product Title Heading Tag)
@@ -155,35 +155,35 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: CSS bugs in the vendor dashboard
 - Fixed: The Motta Builder doesn't work with Elementor 3.25.1
 
-**Version 1.3.8 – September 19 2024**
+## Version 1.3.8 – September 19 2024
 
 - Updated: The templates of WooCommerce 9.3.2
 - Fixed: Can't change columns 5 in the shop page
 - Fixed: Product first tab can't open on mobile
 - Fixed: Some bugs related CSS
 
-**Version 1.3.7 – September 10 2024**
+## Version 1.3.7 – September 10 2024
 
 - Updated: The templates of WooCommerce 9.3
 
-**Version 1.3.6 – August 27 2024**
+## Version 1.3.6 – August 27 2024
 
 - New: Add a new option to show a product video option in the WCFM Store Manager(Appearance > Customizer > Store manager > Custom Fields)
 - Updated: The templates of WooCommerce 9.2.3
 - Fixed: Search by product SKU
 
-**Version 1.3.5 – August 10 2024**
+## Version 1.3.5 – August 10 2024
 
 - New: Add a loading icon to the checkout processing
 - Updated: WooCommerce templates
 - Fixed: Wrong Product gallery when "Frequently bought together" is enabled
 - Fixed: Some bugs related to CSS
 
-**Version 1.3.4 – July 17 2024**
+## Version 1.3.4 – July 17 2024
 
 - Fixed: Duplicate the product thumbnails in the cart page
 
-**Version 1.3.3 – July 16 2024**
+## Version 1.3.3 – July 16 2024
 
 - New: Enable the product image to the checkout page
 - New: Add new option to make cart icon clickable to open cart page
@@ -197,7 +197,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: The affiliate link doesn't work
 - Fixed: Product tabs status on mobile
 
-**Version 1.3.2 – June 19 2024**
+## Version 1.3.2 – June 19 2024
 
 - New: Add a new option to set search columns by the title, excerpt, content
 - New: Add a new option to enable sticky sidebar on the catalog page
@@ -206,12 +206,12 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: The frequently bought together setting is reset when click the quick edit button
 - Fixed: Product gallery is not carousel in the quick view
 
-**Version 1.3.1 – June 3 2024**
+## Version 1.3.1 – June 3 2024
 
 - Updated: Compatible with WooCommerce 8.9.1
 - Fixed: The product gallery doesn't work when enable Motta builder
 
-**Version 1.3.0 – May 20 2024**
+## Version 1.3.0 – May 20 2024
 
 - New: Add new feature - Product Archive Builder
 - New: Add a custom badge to the single product
@@ -221,19 +221,19 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Hide the products out of stock from the search when they are hidden from Woocomerce
 - Fixed: Some bugs in CSS
 
-**Version 1.2.5 – April 24 2024**
+## Version 1.2.5 – April 24 2024
 
 - Fixed: Remove hover underline for a tag
 - Fixed: Store text doesn't show on the vendor info
 
-**Version 1.2.4 – April 23 2024**
+## Version 1.2.4 – April 23 2024
 
 - New: Add Wishlist and Compare Notification when a product is added
 - Updated: The templates of WooCommerce 8.8.2
 - Updated: Open the first product tab on mobile
 - Fixed: Sort by doesn't show in the catalog toolbar on iPad
 
-**Version 1.2.3 – March 25 2024**
+## Version 1.2.3 – March 25 2024
 
 - Updated: The templates of WooCommerce 8.7.0
 - Updated: Increase the Brands Grid limit to 300.
@@ -243,17 +243,17 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Remove duplicate SKU on the product layout v6
 - Fixed: The title will only be hidden if the content of the product content element is empty in Product Content element
 
-**Version 1.2.2 – March 15 2024**
+## Version 1.2.2 – March 15 2024
 
 - Fixed: Kirki can't load the Google fonts
 
-**Version 1.2.1 – March 12 2024**
+## Version 1.2.1 – March 12 2024
 
 - Fixed: Quick View doesn't work
 - Fixed: Can't change the color of the hamburger menu on topbar
 - Fixed: Some bugs about CSS
 
-**Version 1.2.0 – March 11 2024**
+## Version 1.2.0 – March 11 2024
 
 - New: Add new feature - Single Product Builder
 - New: Add hamburger item to the topbar
@@ -269,7 +269,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Sticky header scroll up doesn't work on the single product
 - Fixed: Some bugs about CSS
 
-**Version 1.1.5 – February 20 2024**
+## Version 1.1.5 – February 20 2024
 
 - New: Add a new option to enable the sticky header on scroll up(Customizer > Header > Sticky Header > Sticky On)
 - New: Add socials item to the topbar
@@ -283,7 +283,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Remove a week timer from a countdown timer displayed on a product page
 - Fixed: Some bugs about CSS
 
-**Version 1.1.4 – January 16 2024**
+## Version 1.1.4 – January 16 2024
 
 - New: Add product attributes to the compare page
 - Updated: The templates of WooCommerce 8.5
@@ -296,7 +296,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Can't close the quick view
 - Fixed: The user's avatar does not display with the account text
 
-**Version 1.1.3 – December 25 2023**
+## Version 1.1.3 – December 25 2023
 
 - New: Add 6 columns to products grid element
 - Updated: The search box should only search posts on the blog page
@@ -311,7 +311,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: The shop layout is broken when the shop is set as the homepage
 - Fixed: Some bugs about CSS
 
-**Version 1.1.2 – December 11 2023**
+## Version 1.1.2 – December 11 2023
 
 - Fixed: Cache the main style and script of the theme.
 - Fixed: Remove duplicate H1 tags from the header logo.
@@ -319,14 +319,14 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: AJAX Add to cart doesn't work in the single product
 - Fixed: Product variation gallery doesn't work
 
-**Version 1.1.1 – November 22 2023**
+## Version 1.1.1 – November 22 2023
 
 - New: Compatible with Aelia currency switcher plugin
 - Update: Hiding the sticky add to cart button with the navigation bar is the standard practice on mobile devices.
 - Fixed: The slider can stop at any point in the middle of the product
 - Fixed: The cart item does not appear on the added to cart popup.
 
-**Version 1.1.0 – November 20 2023**
+## Version 1.1.0 – November 20 2023
 
 - New: Compatible with [FiboSearch](https://wordpress.org/plugins/ajax-search-for-woocommerce/) plugin
 - New: Compatible with [Advanced Woo Search](https://wordpress.org/plugins/advanced-woo-search/) plugin
@@ -348,7 +348,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Show the second level of product categories in the hamburger menu.
 - Fixed: The thumbnails in the product gallery are not displayed.
 
-**Version 1.0.6 – October 31 2023**
+## Version 1.0.6 – October 31 2023
 
 - New: Add a Maintenance Mode feature to the Customizer ([Screenshot](https://prnt.sc/tEepDTu1p5j5))
 - New: Compatible with MarketKing Multivendor Marketplace plugin
@@ -364,7 +364,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: In the single product page, the word "by" should be replaced with "in" for the product category
 - Fixed: Redirect to the external product link instead of scrolling to the add to cart form in the sticky add to cart.
 
-**Version 1.0.5 – October 16 2023**
+## Version 1.0.5 – October 16 2023
 
 - New: Add a new option to trim the product description using CSS.
 - New: Add a new option to set the main logo for special pages.
@@ -373,7 +373,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Can't hide the product taxonomy in the single product
 - Fixed: Redirect users to the "My Account" page after they log out
 
-**Version 1.0.4 – October 10 2023**
+## Version 1.0.4 – October 10 2023
 
 - New: Add new options to allow users to disable items on the header.
 - New: Add a new option to show the search icon on mobile
@@ -387,7 +387,7 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Dokan dashboard style
 - Fixed: No header on the Lost Password page
 
-**Version 1.0.3 – September 26 2023**
+## Version 1.0.3 – September 26 2023
 
 - New: Add all product options to a Taxonomy List on a mega menu
 - New: Add a custom badge to the product card
@@ -399,12 +399,12 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fix: Search on sticky header doesn’t work
 - Fix: Some issues related to RTL
 
-**Version 1.0.2 – September 19 2023**
+## Version 1.0.2 – September 19 2023
 
 - Fixed: Banner Countdown issue
 - Fixed: Error that occurred when the Kirki plugin was not activated
 
-**Version 1.0.1 – September 18 2023**
+## Version 1.0.1 – September 18 2023
 
 - New: Added header background color option in Appearance > Customizer > Header > Header Background
 - New: Added hamburger menu to all mobile versions of the header
@@ -414,6 +414,6 @@ description: 'See what changed in each release of the Motta WordPress theme, inc
 - Fixed: Untranslated some strings
 - Fixed: Some RTL-related issues
 
-**Version 1.0.0**
+## Version 1.0.0
 
 - Init

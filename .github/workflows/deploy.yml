@@ -8,10 +8,8 @@ name: Deploy docs
 # CLOUDFLARE_API_TOKEN.
 
 on:
-  # Auto-deploy on push to `main` stays off until a manual run succeeds.
-  # To turn it on: uncomment the two lines below.
-  # push:
-  #   branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
