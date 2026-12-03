@@ -142,5 +142,5 @@ If something goes wrong during installation, find your issue below.
 
 ## Next steps
 
-- [Customizer](../theme-options/customizer/) — Set colors, fonts, and layout after the import.
-- [Theme support](./support/) — Check what support covers before you open a ticket.
+- [Customizer](../../theme-options/customizer/) — Set colors, fonts, and layout after the import.
+- [Theme support](../support/) — Check what support covers before you open a ticket.

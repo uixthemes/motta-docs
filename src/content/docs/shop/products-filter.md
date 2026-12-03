@@ -144,5 +144,5 @@ The size filter needs a size attribute first. Follow the steps below:
 
 ## Next steps
 
-- Learn how to control the catalog pages in [Control Shop Display](./shop/).
+- Learn how to control the catalog pages in [Control Shop Display](../shop/).
 - Set up your product attributes in **Products → Attributes** in your WordPress dashboard.

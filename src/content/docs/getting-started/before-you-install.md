@@ -52,5 +52,5 @@ When you purchase our theme on ThemeForest, you need to download the theme packa
 
 ## Next steps
 
-- [Theme License](./theme-license/) — Check which license you need.
-- [Install theme](./install-theme/) — Get the installable file and set up the theme.
+- [Theme License](../theme-license/) — Check which license you need.
+- [Install theme](../install-theme/) — Get the installable file and set up the theme.
