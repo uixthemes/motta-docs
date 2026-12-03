@@ -1,6 +1,6 @@
 ---
 title: 'Countdown'
-description: '2.'
+description: 'Show a sale countdown timer on a product page in the Motta WordPress theme.'
 ---
 
 ## Product Countdown

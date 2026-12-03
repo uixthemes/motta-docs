@@ -1,6 +1,6 @@
 ---
 title: 'Video featured'
-description: '2.'
+description: 'Show a video as the featured media on a product page in the Motta WordPress theme.'
 ---
 
 ## Product Video Featured

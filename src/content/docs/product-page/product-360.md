@@ -1,6 +1,6 @@
 ---
 title: '360'
-description: '2.'
+description: 'Add a 360-degree product viewer to a product page in the Motta WordPress theme.'
 ---
 
 ## Product 360
