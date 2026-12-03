@@ -6,6 +6,65 @@ head:
   # Full <title> for the homepage; Starlight would otherwise repeat the site name.
   - tag: title
     content: Motta WordPress Theme Documentation | UIX Themes
+  # The old Docsify site used hash URLs (/motta/#/header/logo?id=anchor).
+  # Browsers never send the hash to the server, so send those visitors to the new page here.
+  # Keep the page list in step with the Docsify .md redirects in docs.uix.store.conf.
+  - tag: script
+    content: |
+      (function () {
+        var m = location.hash.match(/^#\/([^?]*?)(?:\.md)?\/?(?:\?id=(.+))?$/);
+        if (!m) return;
+        var p = m[1].replace(/(^|\/)README$/, '');
+        if (p === '') return;
+        // Pages that were merged or renamed. A # picks the section of a merged page.
+        var pages = {
+          'getting-started/introduction': 'getting-started',
+          'getting-started/wordpress-information': 'getting-started/before-you-install#wordpress-information',
+          'getting-started/requirements': 'getting-started/before-you-install#theme-requirements',
+          'getting-started/file-included': 'getting-started/before-you-install#included-files',
+          'installation/download-theme': 'getting-started/install-theme#step-1-download-theme',
+          'installation/install-theme': 'getting-started/install-theme#step-2-install-theme',
+          'installation/install-plugins': 'getting-started/install-theme#step-3-install-plugins',
+          'installation/config-plugins': 'getting-started/install-theme#step-4-configure-image-sizes',
+          'installation/import-demo': 'getting-started/install-theme#step-5-import-demo',
+          'header/header': 'theme-options/header',
+          'header/mega-menu': 'header/mega-menu-create',
+          'product-page/simple-product': 'product-page/product-types#simple-product',
+          'product-page/variable-product': 'product-page/product-types#variable-product',
+          'product-page/grouped-product': 'product-page/product-types#grouped-product',
+          'product-page/affiliate-product': 'product-page/product-types#external-product',
+          'product-page/variation-images-gallery': 'product-page/variation-images',
+          'shop/side-guide': 'product-page/size-guide',
+          'shop/variation-swatches': 'product-page/color-product',
+          'shop/products-filter-items': 'shop/products-filter',
+          'shop/active-products-filter': 'shop/products-filter#add-the-widget',
+          'shop/products-filter-options': 'shop/products-filter#filter-options',
+          'shop/filter-by-price': 'shop/products-filter#filter-by-price',
+          'shop/filter-by-rating': 'shop/products-filter#filter-by-rating',
+          'shop/filter-by-categories': 'shop/products-filter#filter-by-categories',
+          'shop/filter-by-brands': 'shop/products-filter#filter-by-brands',
+          'shop/filter-by-attributes': 'shop/products-filter#filter-by-attributes',
+          'shop/filter-by-color': 'shop/products-filter#filter-by-color',
+          'shop/filter-by-size': 'shop/products-filter#filter-by-size',
+          'theme-options/product-catalog': 'theme-options/shop',
+        };
+        if (Object.prototype.hasOwnProperty.call(pages, p)) p = pages[p];
+        else {
+          // Folders that were renamed; the page names stayed the same.
+          var folders = [
+            [/^customize\//, 'customize-theme/'],
+            [/^translate\//, 'translation/'],
+            [/^update\//, 'updates/'],
+            [/^misc\//, 'other/'],
+            [/^page\//, 'pages/'],
+            [/^header\/mega-menu--/, 'header/mega-menu-'],
+          ];
+          for (var i = 0; i < folders.length; i++) p = p.replace(folders[i][0], folders[i][1]);
+        }
+        var parts = p.split('#');
+        var hash = parts[1] || m[2];
+        location.replace('/motta/' + (parts[0] ? parts[0] + '/' : '') + (hash ? '#' + hash : ''));
+      })();
 hero:
   tagline: Install, customize, and run your multivendor marketplace with Motta.
   actions:
