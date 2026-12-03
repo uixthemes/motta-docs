@@ -36,15 +36,15 @@ jobs:
           fi
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0 # needed for Starlight `lastUpdated` from git history
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: pnpm
@@ -55,22 +55,21 @@ jobs:
       - name: Build site
         run: pnpm build
 
+      # Writes the deploy key to a file only this job can read, without a
+      # third-party action. VPS_KNOWN_HOSTS is the VPS's fingerprint, saved
+      # from a trusted machine, so the deploy can't be sent to a server
+      # pretending to be the VPS.
       - name: Setup SSH key
-        uses: webfactory/ssh-agent@v0.9.0
-        with:
-          ssh-private-key: ${{ secrets.VPS_SSH_KEY }}
-
-      # The VPS's fingerprint, saved from a trusted machine, so the deploy
-      # can't be sent to a server pretending to be the VPS.
-      - name: Add VPS fingerprint
         env:
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
           VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
         run: |
-          if [[ -z "$VPS_KNOWN_HOSTS" ]]; then
-            echo "::error::The VPS_KNOWN_HOSTS secret is missing."
+          if [[ -z "$VPS_SSH_KEY" || -z "$VPS_KNOWN_HOSTS" ]]; then
+            echo "::error::The VPS_SSH_KEY or VPS_KNOWN_HOSTS secret is missing."
             exit 1
           fi
-          mkdir -p ~/.ssh
+          install -m 700 -d ~/.ssh
+          (umask 077 && printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key)
           printf '%s\n' "$VPS_KNOWN_HOSTS" >> ~/.ssh/known_hosts
 
       # Paths are relative to htdocs, because the key is limited by rrsync.
@@ -84,7 +83,7 @@ jobs:
         run: |
           rsync -rlptvz --no-owner --no-group --chmod=D755,F644 \
             --delete --delete-after --max-delete=500 \
-            -e "ssh -p $VPS_SSH_PORT" \
+            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -p $VPS_SSH_PORT" \
             ./dist/ \
             "root@$VPS_SSH_HOST:$SITE_DIR/"
 
