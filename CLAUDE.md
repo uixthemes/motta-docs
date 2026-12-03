@@ -16,7 +16,6 @@ pnpm build         # production build → ./dist/
 pnpm check         # Astro type-check
 pnpm exec prettier --check .
 pnpm exec markdownlint-cli2 "**/*.md"
-vale src/content/docs   # requires `brew install vale && vale sync`
 ```
 
 Pre-commit (husky + lint-staged) auto-formats and lints staged `.md` files. Do not bypass it.
@@ -65,12 +64,13 @@ draft: false # set true to hide from prod build
 ## Writing standards
 
 - **Voice**: second person ("you"), present tense, active voice, contractions OK.
-- **No**: "easy", "simple", "just", "obviously", "merely", "of course" (enforced by Vale).
+- **No**: "easy", "simple", "just", "obviously", "merely", "of course".
 - **UI labels**: **bold** — "Click **Save Changes**".
 - **Paths**: **Appearance → Customize → Header**.
 - **Admonitions**: `:::note`, `:::tip`, `:::caution`, `:::danger` only.
 - **Plain words**: use not utilize, help not assist, change not modify, turn on/off not enable/disable.
-- Vale rules: `.vale/styles/Motta/`. Drafting skill: `.claude/skills/write-docs/`.
+- **Terms**: Customizer (not Theme Options), demo content (not sample data), menu (not nav bar), sidebar (not side panel).
+- Drafting skill: `.claude/skills/write-docs/`.
 
 Migrated pages keep their original wording; they have not been rewritten to this style yet.
 
