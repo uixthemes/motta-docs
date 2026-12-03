@@ -58,15 +58,17 @@ pnpm exec markdownlint-cli2 "**/*.md"
 
 ## Deploying
 
-`main` is production. Once enabled, a push to `main` triggers `.github/workflows/deploy.yml`, which:
+`main` is production. Every push to `main` runs `.github/workflows/deploy.yml`, which:
 
 1. Builds the site with Astro.
 2. `rsync`s `./dist/` to the VPS over SSH.
-3. Purges Cloudflare cache for `/motta/*`.
+3. Purges the Cloudflare cache for `/motta/`.
 
-Required GitHub repo secrets:
+To deploy without pushing, run `gh workflow run deploy.yml` or use **Run workflow** on the **Actions** tab.
 
-- `VPS_SSH_HOST`, `VPS_SSH_USER`, `VPS_SSH_KEY`, `VPS_DEPLOY_PATH`
+The secrets are shared at the `uixthemes` organization level:
+
+- `VPS_SSH_HOST`, `VPS_SSH_KEY`, `VPS_KNOWN_HOSTS`
 - `VPS_SSH_PORT` (optional, defaults to 22)
 - `CLOUDFLARE_ZONE_ID`, `CLOUDFLARE_API_TOKEN`
 

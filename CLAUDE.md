@@ -76,12 +76,13 @@ Migrated pages keep their original wording; they have not been rewritten to this
 
 ## Updating the changelog
 
-Add the new release at the top of `src/content/docs/updates/changelog.md`, using the same format as the existing entries.
+Add the new release at the top of `src/content/docs/updates/changelog.md`, using the same format as the existing entries: a `## Version X.Y.Z – Month D, YYYY` heading, then a bullet list.
 
 ## Deploying
 
-- `./deploy.sh` builds and rsyncs `dist/` to the VPS (configure `SSH_TARGET` via `.env`).
-- `.github/workflows/deploy.yml` is manual (`workflow_dispatch`) until VPS secrets are configured.
+- Every push to `main` deploys to production via `.github/workflows/deploy.yml` (build, rsync to the VPS, Cloudflare purge). Run it by hand with `gh workflow run deploy.yml`.
+- The target folder is `SITE_DIR` at the top of the workflow. Secrets are shared at the `uixthemes` org level.
+- There's no local deploy script: deploy only through the workflow.
 
 ## Conventions
 
