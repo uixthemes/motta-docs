@@ -1,6 +1,8 @@
 ---
-title: 'Shop'
-description: 'You can change it in Appearance > Customize > Mobile > Product Catalog > Product Columns.'
+title: 'Mobile shop'
+description: 'Change how many product columns the shop page shows on mobile in the Motta WordPress theme.'
+sidebar:
+  label: 'Shop'
 ---
 
 ## Change Product Columns

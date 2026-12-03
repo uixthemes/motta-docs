@@ -1,6 +1,6 @@
 ---
 title: 'Variation images gallery'
-description: 'To setup the product color swatches, you can follow the steps below:'
+description: 'Add a separate image gallery to each product variation in the Motta WordPress theme.'
 ---
 
 <a href="https://motta.uix.store/product/apple-iphone-11-64gb/">View Demo</a>

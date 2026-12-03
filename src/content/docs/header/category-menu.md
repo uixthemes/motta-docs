@@ -1,6 +1,6 @@
 ---
 title: 'Category menu'
-description: 'Menus are the default part of any WordPress site.'
+description: 'Create a category menu and assign it to its header location in the Motta WordPress theme.'
 ---
 
 ![Category Menu](../../../assets/images/header--category-menu.png)

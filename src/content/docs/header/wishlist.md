@@ -1,6 +1,8 @@
 ---
-title: 'Wishlist'
-description: 'Install and Activate WCBoost – Wishlist'
+title: 'Header wishlist icon'
+description: 'Show the wishlist icon and counter in the Motta header and set up the WCBoost Wishlist plugin.'
+sidebar:
+  label: 'Wishlist'
 ---
 
 ![Wishlist](../../../assets/images/header-wishlist.png)

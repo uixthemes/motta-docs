@@ -1,6 +1,6 @@
 ---
 title: 'Primary menu'
-description: 'Menus are the default part of any WordPress site.'
+description: 'Create the primary menu and assign it to its header location in the Motta WordPress theme.'
 ---
 
 ![Primary Menu](../../../assets/images/header--primary-menu.png)

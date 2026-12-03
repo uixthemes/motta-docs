@@ -1,6 +1,8 @@
 ---
-title: 'Header'
+title: 'Mobile header'
 description: 'This section contains a option to set a breakpoint where the mobile header displays and the desktop header is hidden'
+sidebar:
+  label: 'Header'
 ---
 
 ## Breakpoint

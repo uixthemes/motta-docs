@@ -1,6 +1,6 @@
 ---
 title: 'Secondary menu'
-description: 'Menus are the default part of any WordPress site.'
+description: 'Create a secondary menu and assign it to its header location in the Motta WordPress theme.'
 ---
 
 ![Secondary Menu](../../../assets/images/header--secondary-menu.png)

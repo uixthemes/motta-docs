@@ -1,6 +1,6 @@
 ---
 title: 'Create Primary Menu'
-description: 'Menus are the default part of any WordPress site.'
+description: 'Create the primary menu that you build a mega menu on in the Motta WordPress theme.'
 ---
 
 Menus are the default part of any WordPress site. If you are new with WordPress, we recommend you take a look at this guide firstly – WordPress Menu User Guide. Here is just our brief introduction to menus.

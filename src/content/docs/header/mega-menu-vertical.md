@@ -1,6 +1,6 @@
 ---
 title: 'Mega menu vertical'
-description: 'We will take a product category as an example.'
+description: 'Build a vertical mega menu from the category menu in the Motta WordPress theme.'
 ---
 
 ![Mega Menu Vertical](../../../assets/images/mega-menu__vertical.png)

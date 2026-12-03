@@ -1,6 +1,6 @@
 ---
 title: 'Color swatches'
-description: 'To setup the product color swatches, you can follow the steps below:'
+description: 'Show color swatches for product variations on variable products in the Motta WordPress theme.'
 ---
 
 <a href="https://motta.uix.store/product/x509jb-ej018-intel-core-i5-1035g1-4gb-256gb-ssd-mx110/">View Demo</a>

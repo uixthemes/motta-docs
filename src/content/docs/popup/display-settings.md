@@ -1,6 +1,8 @@
 ---
-title: 'Display settings'
+title: 'Popup display settings'
 description: 'Motta also supports customizing these things for each popup.'
+sidebar:
+  label: 'Display settings'
 ---
 
 ![Page display settings](../../../assets/images/page--settings.png)

@@ -1,6 +1,6 @@
 ---
 title: 'Config mega menu'
-description: 'The theme adds some options to the menu item.'
+description: 'Configure mega menu settings, content, and layout for each menu item in the Motta WordPress theme.'
 ---
 
 The theme adds some options to the menu item. They allow you to config mega menu. Click the **Mega Menu** link in every menu item to show options.

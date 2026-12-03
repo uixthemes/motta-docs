@@ -1,6 +1,8 @@
 ---
-title: 'Footer'
+title: 'Mobile footer'
 description: 'This section contains options for controlling the layout of the site footer for the entire site on mobile.'
+sidebar:
+  label: 'Footer'
 ---
 
 This section contains options for controlling the layout of the site footer for the entire site on mobile.

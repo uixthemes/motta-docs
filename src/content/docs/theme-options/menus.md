@@ -1,6 +1,8 @@
 ---
-title: 'Menus'
-description: 'This is a default panel of WordPress.'
+title: 'Menus panel'
+description: 'Manage navigation menus from the Menus panel in the Customizer of the Motta WordPress theme.'
+sidebar:
+  label: 'Menus'
 ---
 
 ![Cusomize Menus](../../../assets/images/customize-menus.png)

@@ -1,6 +1,8 @@
 ---
-title: 'Display settings'
+title: 'Page display settings'
 description: 'Motta also supports customizing these things for each individual page.'
+sidebar:
+  label: 'Display settings'
 ---
 
 ![Page display settings](../../../assets/images/page--settings.png)

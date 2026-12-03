@@ -1,6 +1,8 @@
 ---
-title: 'Compare'
-description: 'Install and Activate WCBoost – Compare'
+title: 'Header compare icon'
+description: 'Show the compare icon and counter in the Motta header and set up the WCBoost Products Compare plugin.'
+sidebar:
+  label: 'Compare'
 ---
 
 ![Compare](../../../assets/images/header-compare.png)
